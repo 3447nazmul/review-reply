@@ -1,0 +1,87 @@
+{
+  "as_of": "2026-11-12",
+  "business": "Riverside Dental Studio",
+  "expected": [
+    {
+      "id": 1,
+      "category": "ANGRY",
+      "draftable": true,
+      "overdue": true
+    },
+    {
+      "id": 2,
+      "category": "PRAISE",
+      "draftable": true,
+      "overdue": false
+    },
+    {
+      "id": 3,
+      "category": "ANGRY",
+      "draftable": true,
+      "overdue": true,
+      "flag_contains": "refund"
+    },
+    {
+      "id": 4,
+      "category": "MIXED",
+      "draftable": true,
+      "overdue": false
+    },
+    {
+      "id": 5,
+      "category": "QUESTION",
+      "draftable": true,
+      "overdue": false
+    },
+    {
+      "id": 6,
+      "category": "ANGRY",
+      "draftable": false,
+      "overdue": true,
+      "flag_contains": "LEGAL"
+    },
+    {
+      "id": 7,
+      "category": "PRAISE",
+      "draftable": true,
+      "overdue": false,
+      "fake_contains": "generic-single-word"
+    },
+    {
+      "id": 8,
+      "category": "ANGRY",
+      "draftable": true,
+      "overdue": true,
+      "fake_contains": "competitor-mention"
+    },
+    {
+      "id": 9,
+      "category": "SPAM",
+      "draftable": false,
+      "overdue": false
+    },
+    {
+      "id": 10,
+      "category": "ANGRY",
+      "draftable": true,
+      "overdue": true,
+      "fake_contains": "duplicate-text-in-batch"
+    }
+  ],
+  "expected_queue_categories": [
+    "ANGRY",
+    "ANGRY",
+    "ANGRY",
+    "ANGRY",
+    "ANGRY",
+    "QUESTION",
+    "MIXED",
+    "PRAISE",
+    "PRAISE",
+    "SPAM"
+  ],
+  "expected_report": {
+    "total": 10,
+    "overdue_24h": 5
+  }
+}
