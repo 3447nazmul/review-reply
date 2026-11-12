@@ -1,0 +1,21 @@
+name: review-reply
+version: 0.1.0
+description: Triage Google Business Profile reviews into a reply queue (angry first, 24h SLA) and draft human, specific replies. Draft-only; the owner posts. Never invents fixes, never admits liability.
+license: MIT
+author: Naz Neural Labs
+tags:
+  - reviews
+  - reputation
+  - google-business-profile
+  - local-seo
+  - customer-service
+entry: scripts/review_reply.py
+commands:
+  - triage
+  - draft
+  - check
+  - report
+requires:
+  python: ">=3.10"
+  network: <redacted>
+api_key: <redacted>
