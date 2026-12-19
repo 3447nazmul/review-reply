@@ -1,5 +1,8 @@
 # review-reply sample v0.1.0 — measurements
 
+Re-verified 2026-11-17: UENI 2026 (primary source) and BrightLocal
+2026 re-confirmed; no figures changed. Tests 34/34 green.
+
 Built 2026-11-12, directly by the Chief (direct-only builds rule).
 Sample-first; **not pushed yet** — push only after the user's
 test-report confirmation AND after he creates the repo (name:
